@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  background: wheat;
+  color: black;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left-side, .right-side {
+  flex: 1;
+  padding: 20px;
+}
+
+.left-side {
+  background:cornsilk;
+}
+
+.right-side {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+textarea {
+  width: 70%;
+  height: 80px;
+  font-size: 18px;
+  padding: 10px;
+}
+
+li {
+  background: beige;
+  margin: 10px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
